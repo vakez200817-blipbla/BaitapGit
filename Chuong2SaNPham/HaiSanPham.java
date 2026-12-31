@@ -1,0 +1,20 @@
+package Chuong2SaNPham;
+
+public class HaiSanPham {
+    public static void main(String[] args) {
+        SanPham sp1 = new SanPham();
+        SanPham sp2 = new SanPham();
+
+        System.out.println("Nhap san pham 1:");
+        sp1.nhap();
+
+        System.out.println("Nhap san pham 2:");
+        sp2.nhap();
+
+        System.out.println("\nThong tin san pham 1:");
+        sp1.xuat();
+
+        System.out.println("\nThong tin san pham 2:");
+        sp2.xuat();
+    }
+}
